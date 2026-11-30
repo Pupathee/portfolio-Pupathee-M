@@ -7,16 +7,19 @@
   <meta name="description"
     content="Pupathee M - Portfolio of a B.Tech IT Student & Full-Stack Developer featuring projects in Web Development, Python, and AI." />
   <title>Pupathee M | Portfolio </title>
+  <link rel="stylesheet" href="Antigravity.css" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 
 <body>
 
   <!-- Ambient Glowing Background Elements -->
-  <canvas id="ambient-canvas"></canvas>
   <div class="ambient-orb orb-1"></div>
   <div class="ambient-orb orb-2"></div>
   <div class="ambient-orb orb-3"></div>
+  <div id="antigravity-bg" class="antigravity antigravity--background" aria-hidden="true">
+    <canvas class="antigravity__canvas"></canvas>
+  </div>
 
   <div class="page-shell">
 
@@ -31,6 +34,7 @@
         <nav class="nav-links" id="nav-links">
           <a href="#home" class="active">Home</a>
           <a href="#about">About</a>
+          <a href="#roadmap">Journey</a>
           <a href="#experience">Experience</a>
           <a href="#education">Education</a>
           <a href="#skills">Skills</a>
@@ -126,19 +130,21 @@
             <div class="orbit-ring">
               <div class="orbit-dot"></div>
             </div>
-            <div class="hero-avatar-card">
-              <img src="profile.jpeg" alt="Profile photo of Pupathee M" />
-              <div class="avatar-glass-badge">
-                <div class="badge-icon">
-                  <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 14l9-5-9-5-9 5 9 5z" />
-                    <path stroke-linecap="round" stroke-linejoin="round"
-                      d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0112 20.055a11.952 11.952 0 01-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z" />
-                  </svg>
-                </div>
-                <div class="badge-info">
-                  <p>Pupathee M</p>
-                  <span>B.Tech IT Student @ KSRCT</span>
+            <div class="electric-border-frame" id="hero-electric-border">
+              <div class="hero-avatar-card">
+                <img src="profile.jpeg" alt="Profile photo of Pupathee M" />
+                <div class="avatar-glass-badge">
+                  <div class="badge-icon">
+                    <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M12 14l9-5-9-5-9 5 9 5z" />
+                      <path stroke-linecap="round" stroke-linejoin="round"
+                        d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0112 20.055a11.952 11.952 0 01-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z" />
+                    </svg>
+                  </div>
+                  <div class="badge-info">
+                    <p>Pupathee M</p>
+                    <span>B.Tech IT Student @ KSRCT</span>
+                  </div>
                 </div>
               </div>
             </div>
@@ -162,7 +168,7 @@
             <div class="about-highlights-list">
               <div class="highlight-pill">
                 <div class="pill-icon">⚡</div>
-                <span class="pill-text">HTML5, CSS3, JavaScript , Java , C , C# , Python</span>
+                <span class="pill-text">HTML5, CSS3, JavaScript , Java , C , C# , Python,UiPath</span>
               </div>
               <div class="highlight-pill">
                 <div class="pill-icon">💻</div>
@@ -202,6 +208,196 @@
                 <p>Completed NPTEL &amp; Infosys Springboard tracks</p>
               </div>
             </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Journey Roadmap Section -->
+      <section class="roadmap" id="roadmap">
+        <div class="section-heading reveal">
+          <span class="section-tag">My Journey</span>
+          <h2>Academic milestones to real-world engineering.</h2>
+        </div>
+
+        <div class="wave-scroll-shell reveal">
+          <div class="wave-roadmap">
+            <!-- 01: SSLC (Top Arch) -->
+            <article class="wave-step wave-step--up wave-step--first" style="--step-color: #f59e0b; --step-glow: rgba(245, 158, 11, 0.35);">
+              <div class="wave-slot wave-slot--top">
+                <div class="wave-pill wave-pill--top">Stage 01 · 77.8%</div>
+              </div>
+              <div class="wave-arch-zone">
+                <div class="wave-arch wave-arch--top">
+                  <span class="wave-joint wave-joint--start" aria-hidden="true"></span>
+                  <div class="wave-medallion">
+                    <svg width="28" height="28" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+                    </svg>
+                  </div>
+                </div>
+              </div>
+              <div class="wave-slot wave-slot--bottom">
+                <div class="wave-info">
+                  <h3>SSLC Foundation</h3>
+                  <ul>
+                    <li>Gov. Higher Secondary School, Bungalowpudur</li>
+                    <li>Core math, science &amp; analytical fundamentals</li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+
+            <!-- 02: HSC (Bottom Arch) -->
+            <article class="wave-step wave-step--down" style="--step-color: #fb7185; --step-glow: rgba(251, 113, 133, 0.35);">
+              <div class="wave-slot wave-slot--top">
+                <div class="wave-info">
+                  <h3>Higher Secondary</h3>
+                  <ul>
+                    <li>Gov. Higher Secondary School, Bungalowpudur</li>
+                    <li>Mathematics, Physics, Chemistry &amp; Biology</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="wave-arch-zone">
+                <div class="wave-arch wave-arch--bottom">
+                  <div class="wave-medallion">
+                    <svg width="28" height="28" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
+                    </svg>
+                  </div>
+                </div>
+              </div>
+              <div class="wave-slot wave-slot--bottom">
+                <div class="wave-pill wave-pill--bottom">Stage 02 · 81.5%</div>
+              </div>
+            </article>
+
+            <!-- 03: B.Tech IT (Top Arch) -->
+            <article class="wave-step wave-step--up" style="--step-color: #06b6d4; --step-glow: rgba(6, 182, 212, 0.35);">
+              <div class="wave-slot wave-slot--top">
+                <div class="wave-pill wave-pill--top">Stage 03 · 8.96 CGPA</div>
+              </div>
+              <div class="wave-arch-zone">
+                <div class="wave-arch wave-arch--top">
+                  <div class="wave-medallion">
+                    <svg width="28" height="28" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M12 14l9-5-9-5-9 5 9 5z" />
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0112 20.055a11.952 11.952 0 01-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z" />
+                    </svg>
+                  </div>
+                </div>
+              </div>
+              <div class="wave-slot wave-slot--bottom">
+                <div class="wave-info">
+                  <h3>B.Tech Info Tech</h3>
+                  <ul>
+                    <li>K. S. Rangasamy College of Technology</li>
+                    <li>DSA, DBMS, Java, Python &amp; Web Engineering</li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+
+            <!-- 04: Credentials & Hackathons (Bottom Arch) -->
+            <article class="wave-step wave-step--down" style="--step-color: #8b5cf6; --step-glow: rgba(139, 92, 246, 0.38);">
+              <div class="wave-slot wave-slot--top">
+                <div class="wave-info">
+                  <h3>Credentials &amp; Events</h3>
+                  <ul>
+                    <li>NPTEL, Infosys Springboard, MongoDB &amp; Celonis</li>
+                    <li>24-Hr AI &amp; HPCL Hackathons, KGISL Paper</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="wave-arch-zone">
+                <div class="wave-arch wave-arch--bottom">
+                  <div class="wave-medallion">
+                    <svg width="28" height="28" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z" />
+                    </svg>
+                  </div>
+                </div>
+              </div>
+              <div class="wave-slot wave-slot--bottom">
+                <div class="wave-pill wave-pill--bottom">Stage 04 · 7+ Certs</div>
+              </div>
+            </article>
+
+            <!-- 05: Internship (Top Arch) -->
+            <article class="wave-step wave-step--up" style="--step-color: #ec4899; --step-glow: rgba(236, 72, 153, 0.35);">
+              <div class="wave-slot wave-slot--top">
+                <div class="wave-pill wave-pill--top">Stage 05 · Completed</div>
+              </div>
+              <div class="wave-arch-zone">
+                <div class="wave-arch wave-arch--top">
+                  <div class="wave-medallion">
+                    <svg width="28" height="28" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                    </svg>
+                  </div>
+                </div>
+              </div>
+              <div class="wave-slot wave-slot--bottom">
+                <div class="wave-info">
+                  <h3>IT Internship</h3>
+                  <ul>
+                    <li>Consolidated Private Ltd, Coimbatore</li>
+                    <li>App modules, DB logic &amp; workflow optimization</li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+
+            <!-- 06: Projects & RPA (Bottom Arch) -->
+            <article class="wave-step wave-step--down" style="--step-color: #6366f1; --step-glow: rgba(99, 102, 241, 0.38);">
+              <div class="wave-slot wave-slot--top">
+                <div class="wave-info">
+                  <h3>Projects &amp; RPA</h3>
+                  <ul>
+                    <li>NETSENTRY AI, Air Traffic &amp; Web Store</li>
+                    <li>Ghibli Converter, Salesforce &amp; UiPath News Bot</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="wave-arch-zone">
+                <div class="wave-arch wave-arch--bottom">
+                  <div class="wave-medallion">
+                    <svg width="28" height="28" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
+                    </svg>
+                  </div>
+                </div>
+              </div>
+              <div class="wave-slot wave-slot--bottom">
+                <div class="wave-pill wave-pill--bottom">Stage 06 · 6+ Builds</div>
+              </div>
+            </article>
+
+            <!-- 07: Now / Next Step (Top Arch) -->
+            <article class="wave-step wave-step--up wave-step--last" style="--step-color: #10b981; --step-glow: rgba(16, 185, 129, 0.4);">
+              <div class="wave-slot wave-slot--top">
+                <div class="wave-pill wave-pill--top">Now · Open to Roles</div>
+              </div>
+              <div class="wave-arch-zone">
+                <div class="wave-arch wave-arch--top">
+                  <span class="wave-joint wave-joint--end" aria-hidden="true"></span>
+                  <div class="wave-medallion">
+                    <svg width="28" height="28" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                    </svg>
+                  </div>
+                </div>
+              </div>
+              <div class="wave-slot wave-slot--bottom">
+                <div class="wave-info">
+                  <h3>Full-Stack, AI &amp; RPA</h3>
+                  <ul>
+                    <li>Java, JavaScript, Python &amp; UiPath</li>
+                    <li>Problem Solving &amp; Programming Skills</li>
+                  </ul>
+                </div>
+              </div>
+            </article>
           </div>
         </div>
       </section>
@@ -255,7 +451,7 @@
               <span class="skill-tag">Software Development</span>
               <span class="skill-tag">Web Technologies</span>
               <span class="skill-tag">System Analysis</span>
-              <span class="skill-tag">Coimbatore</span>
+              <span class="skill-tag">Data Analytics</span>
             </div>
           </div>
         </div>
@@ -281,7 +477,7 @@
               <p class="institution">K. S. Rangasamy College of Technology, Tiruchengode</p>
               <p>Undergraduate coursework in Data Structures, Web Development, DBMS, and Software Engineering.</p>
             </div>
-            <div class="score-badge">CGPA: 8.96 (up to 4th Sem)</div>
+            <div class="score-badge">CGPA: 8.96</div>
           </article>
 
           <article class="detail-card reveal">
@@ -332,7 +528,8 @@
               </div>
               <h3>AI / ML Fundamentals</h3>
             </div>
-            <p>Exploring machine learning workflows, predictive modeling, and applied AI for real-world problem solving.</p>
+            <p>Exploring machine learning workflows, predictive modeling, and applied AI for real-world problem solving.
+            </p>
             <div class="skill-tags">
               <span class="skill-tag">Python</span>
               <span class="skill-tag">Machine Learning</span>
@@ -438,6 +635,7 @@
           <button class="filter-btn" data-filter="web">Web Development</button>
           <button class="filter-btn" data-filter="python">Python</button>
           <button class="filter-btn" data-filter="salesforce">Salesforce</button>
+          <button class="filter-btn" data-filter="uipath">UiPath</button>
         </div>
 
         <div class="project-grid">
@@ -454,7 +652,8 @@
               </div>
               <h3>NETSENTRY AI - AI Driven Network Threat Prediction System</h3>
               <p>Built an intelligent cybersecurity prediction system that analyzes network traffic patterns to detect
-                suspicious activity, forecast possible threats, and support proactive defense decisions in real time.</p>
+                suspicious activity, forecast possible threats, and support proactive defense decisions in real time.
+              </p>
             </div>
             <div class="project-actions">
               <a href="#contact" class="project-link">
@@ -565,6 +764,31 @@
               </a>
             </div>
           </article>
+
+          <article class="project-card reveal" data-category="uipath">
+            <div>
+              <div class="project-top">
+                <span class="project-category-badge">UiPath</span>
+                <div class="project-icon-box">
+                  <svg width="22" height="22" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                      d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v1m2 13a2 2 0 01-2-2V7m2 13a2 2 0 002-2V9a2 2 0 00-2-2h-2m-4-3H9M7 16h6M7 8h6v4H7V8z" />
+                  </svg>
+                </div>
+              </div>
+              <h3>Automated News Generation &amp; Daily Report</h3>
+              <p>Built an end-to-end UiPath RPA workflow that scrapes top news headlines, summarizes key stories into a
+                structured daily report, and automatically delivers the digest on schedule.</p>
+            </div>
+            <div class="project-actions">
+              <a href="#contact" class="project-link">
+                <span>Discuss Project</span>
+                <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                </svg>
+              </a>
+            </div>
+          </article>
         </div>
       </section>
 
@@ -648,7 +872,8 @@
           <article class="cert-card reveal">
             <div class="cert-badge-icon">
               <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M12 2l3 7h7l-5.5 4 2 7L12 16l-6.5 4 2-7L2 9h7z" />
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M12 2l3 7h7l-5.5 4 2 7L12 16l-6.5 4 2-7L2 9h7z" />
               </svg>
             </div>
             <div class="cert-content">
@@ -675,7 +900,8 @@
           <article class="cert-card reveal">
             <div class="cert-badge-icon">
               <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4 13l-1.41 1.41L12 13.83l-2.59 2.58L8 15l2.59-2.59L8 9.83 9.41 8.41 12 11l2.59-2.59L16 9.83l-2.59 2.58L16 15z" />
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4 13l-1.41 1.41L12 13.83l-2.59 2.58L8 15l2.59-2.59L8 9.83 9.41 8.41 12 11l2.59-2.59L16 9.83l-2.59 2.58L16 15z" />
               </svg>
             </div>
             <div class="cert-content">
@@ -768,8 +994,7 @@
 
     <!-- Footer -->
     <footer class="footer">
-      <p>© <span id="year-span"></span> Pupathee M. Built with HTML5, CSS3 &amp; JavaScript. Ready to learn, contribute,
-        and innovate.</p>
+      <p>© <span id="year-span"></span> Pupathee M.Ready to learn, contribute and innovate.</p>
     </footer>
   </div>
 
@@ -790,6 +1015,8 @@
     </svg>
   </button>
 
+  <script src="antigravity.js"></script>
+  <script src="borders.js"></script>
   <script src="script.js"></script>
 </body>
 

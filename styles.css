@@ -3,13 +3,13 @@
    Theme: Modern Deep Space Dark + Neon Glassmorphism & Micro-animations
    ========================================================================== */
 
-@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,600&display=swap');
 
 :root {
   color-scheme: dark;
-  --font-primary: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
-  --font-heading: 'Montserrat', sans-serif;
-  --font-mono: 'Fira Code', monospace;
+  --font-primary: "Cormorant", serif;
+  --font-heading: "Cormorant", serif;
+  --font-mono: "Cormorant", serif;
 
   /* Color Palette */
   --bg-dark: #070913;
@@ -58,7 +58,7 @@
 
 html {
   scroll-behavior: smooth;
-  font-size: 16px;
+  font-size: 18px;
   background-color: var(--bg-dark);
 }
 
@@ -70,6 +70,13 @@ body {
   overflow-x: hidden;
   position: relative;
   min-height: 100vh;
+}
+
+button,
+input,
+textarea,
+select {
+  font-family: inherit;
 }
 
 /* Custom Scrollbar */
@@ -92,6 +99,15 @@ body {
 }
 
 /* Background Canvas & Glowing Ambient Orbs */
+.antigravity.antigravity--background {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 0;
+}
+
 #ambient-canvas {
   position: fixed;
   top: 0;
@@ -100,7 +116,8 @@ body {
   height: 100vh;
   pointer-events: none;
   z-index: 0;
-  opacity: 0.6;
+  opacity: 0.75;
+  mix-blend-mode: screen;
 }
 
 .ambient-orb {
@@ -226,7 +243,7 @@ body {
 .nav-links {
   display: flex;
   align-items: center;
-  gap: 6px;
+  gap: 4px;
   background: rgba(255, 255, 255, 0.03);
   padding: 4px;
   border-radius: var(--radius-full);
@@ -235,13 +252,14 @@ body {
 
 .nav-links a {
   position: relative;
-  padding: 8px 16px;
+  padding: 8px 13px;
   color: var(--text-muted);
   text-decoration: none;
   font-size: 0.9rem;
   font-weight: 500;
   border-radius: var(--radius-full);
   transition: var(--transition-fast);
+  white-space: nowrap;
 }
 
 .nav-links a:hover {
@@ -592,6 +610,38 @@ body {
   box-shadow: 0 0 15px var(--accent-cyan);
 }
 
+.electric-border-frame {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border-radius: 36px;
+  transition: transform 0.5s ease;
+}
+
+.electric-border-frame:hover {
+  transform: scale(1.02) rotate(1deg);
+}
+
+.electric-border__canvas {
+  position: absolute;
+  pointer-events: none;
+  z-index: 3;
+}
+
+.star-border {
+  position: relative;
+}
+
+.star-border__canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 2;
+  border-radius: inherit;
+}
+
 .hero-avatar-card {
   position: relative;
   width: 100%;
@@ -603,11 +653,6 @@ body {
   backdrop-filter: blur(16px);
   box-shadow: 0 30px 60px -12px rgba(0, 0, 0, 0.6), var(--shadow-glow-purple);
   overflow: hidden;
-  transition: transform 0.5s ease;
-}
-
-.hero-avatar-card:hover {
-  transform: scale(1.02) rotate(1deg);
 }
 
 .hero-avatar-card img {
@@ -811,6 +856,216 @@ section {
 .timeline-mini-item p {
   font-size: 0.85rem;
   color: var(--text-muted);
+}
+
+/* Journey Roadmap Section (Alternating S-Curve Wave Template) */
+.wave-scroll-shell {
+  background: var(--bg-card);
+  border: 1px solid var(--border-glass);
+  border-radius: var(--radius-lg);
+  padding: 36px 28px;
+  backdrop-filter: blur(16px);
+  box-shadow: var(--shadow-card);
+  overflow-x: auto;
+}
+
+.wave-roadmap {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  min-width: 1040px;
+  align-items: stretch;
+}
+
+.wave-step {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  position: relative;
+}
+
+.wave-slot {
+  min-height: 155px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0 10px;
+}
+
+.wave-slot--top {
+  justify-content: flex-end;
+  padding-bottom: 18px;
+}
+
+.wave-slot--bottom {
+  justify-content: flex-start;
+  padding-top: 18px;
+}
+
+/* Pill Badges with Pointer Triangles */
+.wave-pill {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 7px 14px;
+  border-radius: var(--radius-full);
+  background: var(--step-color);
+  color: #070913;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+  box-shadow: 0 6px 20px var(--step-glow);
+}
+
+.wave-pill::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 0;
+  border-left: 7px solid transparent;
+  border-right: 7px solid transparent;
+}
+
+.wave-pill--top::after {
+  bottom: -7px;
+  border-top: 8px solid var(--step-color);
+}
+
+.wave-pill--bottom::after {
+  top: -7px;
+  border-bottom: 8px solid var(--step-color);
+}
+
+/* Arch & Medallion Zone */
+.wave-arch-zone {
+  position: relative;
+  height: 184px;
+  display: flex;
+  flex-direction: column;
+}
+
+.wave-arch {
+  position: relative;
+  width: 100%;
+  height: 92px;
+  display: flex;
+  justify-content: center;
+}
+
+.wave-arch--top {
+  margin-top: 0;
+  align-items: flex-end;
+  border-top: 3px solid var(--step-color);
+  border-left: 3px solid var(--step-color);
+  border-right: 3px solid var(--step-color);
+  border-radius: 120px 120px 0 0;
+  box-shadow: inset 0 6px 18px -10px var(--step-glow);
+}
+
+.wave-arch--bottom {
+  margin-top: 92px;
+  align-items: flex-start;
+  border-bottom: 3px solid var(--step-color);
+  border-left: 3px solid var(--step-color);
+  border-right: 3px solid var(--step-color);
+  border-radius: 0 0 120px 120px;
+  box-shadow: inset 0 -6px 18px -10px var(--step-glow);
+}
+
+.wave-medallion {
+  position: relative;
+  width: 78px;
+  height: 78px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 30% 30%, color-mix(in srgb, var(--step-color) 45%, #1e293b), #0b1022 85%);
+  border: 2px solid color-mix(in srgb, var(--step-color) 70%, #ffffff 20%);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 10px 28px var(--step-glow), inset 0 0 18px rgba(255, 255, 255, 0.12);
+  transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.35s ease;
+}
+
+.wave-arch--top .wave-medallion {
+  transform: translateY(28px);
+}
+
+.wave-arch--bottom .wave-medallion {
+  transform: translateY(-28px);
+}
+
+.wave-step:hover .wave-arch--top .wave-medallion {
+  transform: translateY(24px) scale(1.08);
+  box-shadow: 0 14px 36px var(--step-glow);
+}
+
+.wave-step:hover .wave-arch--bottom .wave-medallion {
+  transform: translateY(-24px) scale(1.08);
+  box-shadow: 0 14px 36px var(--step-glow);
+}
+
+.wave-joint {
+  position: absolute;
+  bottom: -6px;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: var(--step-color);
+  box-shadow: 0 0 12px var(--step-color);
+}
+
+.wave-joint--start {
+  left: -7px;
+}
+
+.wave-joint--end {
+  right: -7px;
+  background: #070913;
+  border: 2.5px solid var(--step-color);
+}
+
+/* Step Text & Bullets */
+.wave-info {
+  text-align: left;
+  width: 100%;
+  max-width: 165px;
+}
+
+.wave-info h3 {
+  font-family: var(--font-heading);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--text-main);
+  margin-bottom: 6px;
+  text-align: center;
+}
+
+.wave-info ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.wave-info li {
+  position: relative;
+  padding-left: 13px;
+  font-size: 0.78rem;
+  line-height: 1.4;
+  color: var(--text-muted);
+}
+
+.wave-info li::before {
+  content: '◦';
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: var(--step-color);
+  font-weight: 700;
 }
 
 /* Experience Section */
