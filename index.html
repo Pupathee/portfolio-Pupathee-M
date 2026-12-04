@@ -60,6 +60,15 @@
             </a>
           </div>
 
+          <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light theme" title="Toggle light/dark theme">
+            <svg class="theme-icon theme-icon--sun" width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+            </svg>
+            <svg class="theme-icon theme-icon--moon" width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
+            </svg>
+          </button>
+
           <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation">
             <span></span>
             <span></span>
@@ -212,192 +221,179 @@
         </div>
       </section>
 
-      <!-- Journey Roadmap Section -->
+      <!-- Journey Roadmap Section (Vertical Tree Structure) -->
       <section class="roadmap" id="roadmap">
         <div class="section-heading reveal">
           <span class="section-tag">My Journey</span>
           <h2>Academic milestones to real-world engineering.</h2>
         </div>
 
-        <div class="wave-scroll-shell reveal">
-          <div class="wave-roadmap">
-            <!-- 01: SSLC (Top Arch) -->
-            <article class="wave-step wave-step--up wave-step--first" style="--step-color: #f59e0b; --step-glow: rgba(245, 158, 11, 0.35);">
-              <div class="wave-slot wave-slot--top">
-                <div class="wave-pill wave-pill--top">Stage 01 · 77.8%</div>
-              </div>
-              <div class="wave-arch-zone">
-                <div class="wave-arch wave-arch--top">
-                  <span class="wave-joint wave-joint--start" aria-hidden="true"></span>
-                  <div class="wave-medallion">
-                    <svg width="28" height="28" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
-                      <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
-                    </svg>
-                  </div>
-                </div>
-              </div>
-              <div class="wave-slot wave-slot--bottom">
-                <div class="wave-info">
-                  <h3>SSLC Foundation</h3>
-                  <ul>
-                    <li>Gov. Higher Secondary School, Bungalowpudur</li>
-                    <li>Core math, science &amp; analytical fundamentals</li>
-                  </ul>
-                </div>
-              </div>
-            </article>
+        <div class="journey-tree">
+          <div class="tree-root reveal">
+            <span class="tree-root-dot" aria-hidden="true"></span>
+            <span>Journey Root · Foundation to Engineering</span>
+          </div>
 
-            <!-- 02: HSC (Bottom Arch) -->
-            <article class="wave-step wave-step--down" style="--step-color: #fb7185; --step-glow: rgba(251, 113, 133, 0.35);">
-              <div class="wave-slot wave-slot--top">
-                <div class="wave-info">
-                  <h3>Higher Secondary</h3>
-                  <ul>
-                    <li>Gov. Higher Secondary School, Bungalowpudur</li>
-                    <li>Mathematics, Physics, Chemistry &amp; Biology</li>
-                  </ul>
-                </div>
-              </div>
-              <div class="wave-arch-zone">
-                <div class="wave-arch wave-arch--bottom">
-                  <div class="wave-medallion">
-                    <svg width="28" height="28" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
-                      <path stroke-linecap="round" stroke-linejoin="round" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
-                    </svg>
-                  </div>
-                </div>
-              </div>
-              <div class="wave-slot wave-slot--bottom">
-                <div class="wave-pill wave-pill--bottom">Stage 02 · 81.5%</div>
-              </div>
-            </article>
+          <div class="tree-trunk" aria-hidden="true"></div>
 
-            <!-- 03: B.Tech IT (Top Arch) -->
-            <article class="wave-step wave-step--up" style="--step-color: #06b6d4; --step-glow: rgba(6, 182, 212, 0.35);">
-              <div class="wave-slot wave-slot--top">
-                <div class="wave-pill wave-pill--top">Stage 03 · 8.96 CGPA</div>
-              </div>
-              <div class="wave-arch-zone">
-                <div class="wave-arch wave-arch--top">
-                  <div class="wave-medallion">
-                    <svg width="28" height="28" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
-                      <path stroke-linecap="round" stroke-linejoin="round" d="M12 14l9-5-9-5-9 5 9 5z" />
-                      <path stroke-linecap="round" stroke-linejoin="round" d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0112 20.055a11.952 11.952 0 01-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z" />
-                    </svg>
-                  </div>
+          <!-- Branch 01: SSLC (Left) -->
+          <div class="tree-branch tree-branch--left reveal-left" style="--step-color: #f59e0b; --step-glow: rgba(245, 158, 11, 0.32);">
+            <div class="tree-node" aria-hidden="true">01</div>
+            <div class="tree-arm" aria-hidden="true"></div>
+            <article class="tree-leaf">
+              <div class="tree-leaf-top">
+                <div class="tree-icon">
+                  <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+                  </svg>
                 </div>
+                <span class="tree-badge">Stage 01 · 77.8%</span>
               </div>
-              <div class="wave-slot wave-slot--bottom">
-                <div class="wave-info">
-                  <h3>B.Tech Info Tech</h3>
-                  <ul>
-                    <li>K. S. Rangasamy College of Technology</li>
-                    <li>DSA, DBMS, Java, Python &amp; Web Engineering</li>
-                  </ul>
-                </div>
-              </div>
+              <h3>SSLC Foundation</h3>
+              <p class="tree-place">Gov. Higher Secondary School, Bungalowpudur</p>
+              <ul>
+                <li>Built core fundamentals in mathematics &amp; science</li>
+                <li>Developed early analytical &amp; problem-solving habits</li>
+              </ul>
             </article>
+          </div>
 
-            <!-- 04: Credentials & Hackathons (Bottom Arch) -->
-            <article class="wave-step wave-step--down" style="--step-color: #8b5cf6; --step-glow: rgba(139, 92, 246, 0.38);">
-              <div class="wave-slot wave-slot--top">
-                <div class="wave-info">
-                  <h3>Credentials &amp; Events</h3>
-                  <ul>
-                    <li>NPTEL, Infosys Springboard, MongoDB &amp; Celonis</li>
-                    <li>24-Hr AI &amp; HPCL Hackathons, KGISL Paper</li>
-                  </ul>
+          <!-- Branch 02: HSC (Right) -->
+          <div class="tree-branch tree-branch--right reveal-right" style="--step-color: #fb7185; --step-glow: rgba(251, 113, 133, 0.32);">
+            <div class="tree-node" aria-hidden="true">02</div>
+            <div class="tree-arm" aria-hidden="true"></div>
+            <article class="tree-leaf">
+              <div class="tree-leaf-top">
+                <div class="tree-icon">
+                  <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
+                  </svg>
                 </div>
+                <span class="tree-badge">Stage 02 · 81.5%</span>
               </div>
-              <div class="wave-arch-zone">
-                <div class="wave-arch wave-arch--bottom">
-                  <div class="wave-medallion">
-                    <svg width="28" height="28" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
-                      <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z" />
-                    </svg>
-                  </div>
-                </div>
-              </div>
-              <div class="wave-slot wave-slot--bottom">
-                <div class="wave-pill wave-pill--bottom">Stage 04 · 7+ Certs</div>
-              </div>
+              <h3>Higher Secondary (HSC)</h3>
+              <p class="tree-place">Gov. Higher Secondary School, Bungalowpudur</p>
+              <ul>
+                <li>Focused on Mathematics, Physics, Chemistry &amp; Biology</li>
+                <li>Strengthened quantitative reasoning &amp; scientific rigor</li>
+              </ul>
             </article>
+          </div>
 
-            <!-- 05: Internship (Top Arch) -->
-            <article class="wave-step wave-step--up" style="--step-color: #ec4899; --step-glow: rgba(236, 72, 153, 0.35);">
-              <div class="wave-slot wave-slot--top">
-                <div class="wave-pill wave-pill--top">Stage 05 · Completed</div>
-              </div>
-              <div class="wave-arch-zone">
-                <div class="wave-arch wave-arch--top">
-                  <div class="wave-medallion">
-                    <svg width="28" height="28" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
-                      <path stroke-linecap="round" stroke-linejoin="round" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
-                    </svg>
-                  </div>
+          <!-- Branch 03: B.Tech IT (Left) -->
+          <div class="tree-branch tree-branch--left reveal-left" style="--step-color: #06b6d4; --step-glow: rgba(6, 182, 212, 0.32);">
+            <div class="tree-node" aria-hidden="true">03</div>
+            <div class="tree-arm" aria-hidden="true"></div>
+            <article class="tree-leaf">
+              <div class="tree-leaf-top">
+                <div class="tree-icon">
+                  <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 14l9-5-9-5-9 5 9 5z" />
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0112 20.055a11.952 11.952 0 01-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z" />
+                  </svg>
                 </div>
+                <span class="tree-badge">Stage 03 · 8.96 CGPA</span>
               </div>
-              <div class="wave-slot wave-slot--bottom">
-                <div class="wave-info">
-                  <h3>IT Internship</h3>
-                  <ul>
-                    <li>Consolidated Private Ltd, Coimbatore</li>
-                    <li>App modules, DB logic &amp; workflow optimization</li>
-                  </ul>
-                </div>
-              </div>
+              <h3>B.Tech Information Technology</h3>
+              <p class="tree-place">K. S. Rangasamy College of Technology, Tiruchengode</p>
+              <ul>
+                <li>Data Structures, DBMS &amp; Software Engineering</li>
+                <li>Core programming in C, Java, C#, Python &amp; JavaScript</li>
+              </ul>
             </article>
+          </div>
 
-            <!-- 06: Projects & RPA (Bottom Arch) -->
-            <article class="wave-step wave-step--down" style="--step-color: #6366f1; --step-glow: rgba(99, 102, 241, 0.38);">
-              <div class="wave-slot wave-slot--top">
-                <div class="wave-info">
-                  <h3>Projects &amp; RPA</h3>
-                  <ul>
-                    <li>NETSENTRY AI, Air Traffic &amp; Web Store</li>
-                    <li>Ghibli Converter, Salesforce &amp; UiPath News Bot</li>
-                  </ul>
+          <!-- Branch 04: Credentials & Hackathons (Right) -->
+          <div class="tree-branch tree-branch--right reveal-right" style="--step-color: #8b5cf6; --step-glow: rgba(139, 92, 246, 0.35);">
+            <div class="tree-node" aria-hidden="true">04</div>
+            <div class="tree-arm" aria-hidden="true"></div>
+            <article class="tree-leaf">
+              <div class="tree-leaf-top">
+                <div class="tree-icon">
+                  <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z" />
+                  </svg>
                 </div>
+                <span class="tree-badge">Stage 04 · 7+ Certs</span>
               </div>
-              <div class="wave-arch-zone">
-                <div class="wave-arch wave-arch--bottom">
-                  <div class="wave-medallion">
-                    <svg width="28" height="28" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
-                      <path stroke-linecap="round" stroke-linejoin="round" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
-                    </svg>
-                  </div>
-                </div>
-              </div>
-              <div class="wave-slot wave-slot--bottom">
-                <div class="wave-pill wave-pill--bottom">Stage 06 · 6+ Builds</div>
-              </div>
+              <h3>Credentials &amp; Hackathons</h3>
+              <p class="tree-place">NPTEL · Infosys Springboard · MongoDB · Celonis · KGISL · HPCL</p>
+              <ul>
+                <li>Certified in C/Python, Web Tech, MongoDB &amp; Process Mining</li>
+                <li>Competed in 24-Hr AI &amp; HPCL Hackathons; KGISL paper</li>
+              </ul>
             </article>
+          </div>
 
-            <!-- 07: Now / Next Step (Top Arch) -->
-            <article class="wave-step wave-step--up wave-step--last" style="--step-color: #10b981; --step-glow: rgba(16, 185, 129, 0.4);">
-              <div class="wave-slot wave-slot--top">
-                <div class="wave-pill wave-pill--top">Now · Open to Roles</div>
-              </div>
-              <div class="wave-arch-zone">
-                <div class="wave-arch wave-arch--top">
-                  <span class="wave-joint wave-joint--end" aria-hidden="true"></span>
-                  <div class="wave-medallion">
-                    <svg width="28" height="28" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
-                      <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
-                    </svg>
-                  </div>
+          <!-- Branch 05: Internship (Left) -->
+          <div class="tree-branch tree-branch--left reveal-left" style="--step-color: #ec4899; --step-glow: rgba(236, 72, 153, 0.32);">
+            <div class="tree-node" aria-hidden="true">05</div>
+            <div class="tree-arm" aria-hidden="true"></div>
+            <article class="tree-leaf">
+              <div class="tree-leaf-top">
+                <div class="tree-icon">
+                  <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                  </svg>
                 </div>
+                <span class="tree-badge">Stage 05 · Completed</span>
               </div>
-              <div class="wave-slot wave-slot--bottom">
-                <div class="wave-info">
-                  <h3>Full-Stack, AI &amp; RPA</h3>
-                  <ul>
-                    <li>Java, JavaScript, Python &amp; UiPath</li>
-                    <li>Problem Solving &amp; Programming Skills</li>
-                  </ul>
-                </div>
-              </div>
+              <h3>Software / IT Internship</h3>
+              <p class="tree-place">Consolidated Private Ltd, Coimbatore</p>
+              <ul>
+                <li>Designed &amp; tested application modules and database logic</li>
+                <li>Applied industry software engineering &amp; workflow standards</li>
+              </ul>
             </article>
+          </div>
+
+          <!-- Branch 06: Projects & RPA (Right) -->
+          <div class="tree-branch tree-branch--right reveal-right" style="--step-color: #6366f1; --step-glow: rgba(99, 102, 241, 0.35);">
+            <div class="tree-node" aria-hidden="true">06</div>
+            <div class="tree-arm" aria-hidden="true"></div>
+            <article class="tree-leaf">
+              <div class="tree-leaf-top">
+                <div class="tree-icon">
+                  <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
+                  </svg>
+                </div>
+                <span class="tree-badge">Stage 06 · 6+ Builds</span>
+              </div>
+              <h3>AI, Full-Stack &amp; UiPath Projects</h3>
+              <p class="tree-place">Academic &amp; Independent Portfolio</p>
+              <ul>
+                <li>NETSENTRY AI, Air Traffic Prediction &amp; Web Store Platform</li>
+                <li>Ghibli Image Converter, Agrocatalyst &amp; UiPath Daily News Bot</li>
+              </ul>
+            </article>
+          </div>
+
+          <!-- Branch 07: Now / Open to Roles (Left, Active Growth Tip) -->
+          <div class="tree-branch tree-branch--left tree-branch--current reveal-left" style="--step-color: #10b981; --step-glow: rgba(16, 185, 129, 0.38);">
+            <div class="tree-node" aria-hidden="true"><span class="tree-pulse"></span></div>
+            <div class="tree-arm" aria-hidden="true"></div>
+            <article class="tree-leaf">
+              <div class="tree-leaf-top">
+                <div class="tree-icon">
+                  <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                  </svg>
+                </div>
+                <span class="tree-badge">Now · Open to Roles</span>
+              </div>
+              <h3>Full-Stack, AI &amp; Automation Engineer</h3>
+              <p class="tree-place">Ready to Learn, Contribute &amp; Innovate</p>
+              <ul>
+                <li>Java, JavaScript, Python &amp; UiPath RPA</li>
+                <li>Problem Solving &amp; Programming Skills</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="tree-tip reveal">
+            <span class="tree-tip-dot" aria-hidden="true"></span>
+            <span>Growing Forward · Open to Software &amp; AI Opportunities</span>
           </div>
         </div>
       </section>

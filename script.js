@@ -4,22 +4,47 @@
  */
 
 document.addEventListener('DOMContentLoaded', () => {
-  // 0. Antigravity WebGL Background Animation
+  // 0. Antigravity WebGL Background Animation & Theme Toggle
   const antigravityBg = id('antigravity-bg');
+  let antigravityController = null;
+  const savedTheme = localStorage.getItem('portfolio-theme');
+  const initialTheme = savedTheme === 'light' ? 'light' : 'dark';
+  if (initialTheme === 'light') {
+    document.documentElement.setAttribute('data-theme', 'light');
+  }
+
   if (antigravityBg && typeof window.createAntigravity === 'function') {
-    window.createAntigravity(antigravityBg, {
-      colors: ['#6366f1', '#213351', '#2e4872'],
-      count: 3050,
-      magnetRadius: 4.5,
-      ringRadius: 3,
-      particleSize: 0.9,
+    antigravityController = window.createAntigravity(antigravityBg, {
+      colors: ['#3b2c7a', '#346d7b', '#448265'],
+      count: 500,
+      magnetRadius: 9,
+      ringRadius: 2,
+      particleSize: 0.55,
       autoAnimate: true,
-      colorMode: 'radial',
+      colorSpeed: 0.06,
       particleShape: 'sphere',
-      waveCount: 4,
-      pulseSpeed: 3.5,
-      ambient: 0.18,
-      lerpSpeed: 0.1
+      lightMode: true
+    });
+  }
+
+  const themeToggleBtn = id('theme-toggle');
+  if (themeToggleBtn) {
+    const syncThemeButton = isLight => {
+      themeToggleBtn.setAttribute('aria-label', isLight ? 'Switch to dark theme' : 'Switch to light theme');
+      themeToggleBtn.setAttribute('aria-pressed', isLight ? 'true' : 'false');
+    };
+    syncThemeButton(initialTheme === 'light');
+
+    themeToggleBtn.addEventListener('click', () => {
+      const nextLight = document.documentElement.getAttribute('data-theme') !== 'light';
+      if (nextLight) {
+        document.documentElement.setAttribute('data-theme', 'light');
+      } else {
+        document.documentElement.removeAttribute('data-theme');
+      }
+      localStorage.setItem('portfolio-theme', nextLight ? 'light' : 'dark');
+      syncThemeButton(nextLight);
+      antigravityController?.update({ lightMode: true });
     });
   }
 
@@ -54,7 +79,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     document
       .querySelectorAll(
-        '.about-card-widget, .experience-card, .wave-scroll-shell, .detail-card, .skill-card, .project-card, .cert-card, .resume-banner, .contact-wrapper'
+        '.about-card-widget, .experience-card, .tree-leaf, .detail-card, .skill-card, .project-card, .cert-card, .resume-banner, .contact-wrapper'
       )
       .forEach((card, index) => {
         window.createStarBorder(card, {
